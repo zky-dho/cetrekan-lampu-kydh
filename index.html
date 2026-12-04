@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cetrekan KyDh Project</title>
+
+  <!--- PURE CSS --->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.1.0/build/pure-min.css"
+    integrity="sha384-kj0X2NG2KHBie8Tq8fH1kxnyWM9XsXQpq7XdwbKmFKjwwaXGKBlB2Klu3VOltSFx" crossorigin="anonymous">
+
+  <!--- STYLING CSS IN PURE CSS --->
+  <div>
+    <style>
+      /* BOTTON LAMP ON */
+      .button-secondary {
+        background: rgb(28, 126, 157);
+        color: white;
+        /* this is a blue */
+      }
+
+      /* BUTTON LAMP OFF */
+      .button-error {
+        background: rgb(202, 60, 60);
+        color: white;
+        /* this is a maroon */
+      }
+    </style>
+  </div>
+</head>
+
+<body>
+  <!--- STYLE CSS --->
+  <style>
+    body {
+      background-color: #636366;
+    }
+  </style>
+
+  <div class="pure-g">
+    <!--- LAMPU PERTAMA --->
+    <div class="pure-u-1 pure-u-md-1-3">
+      <img src="assets/images/off.gif" alt="" id="lampu1" />
+      <button onclick="kydhsaklar1('on')" class="button-secondary pure-button">Hidupkan Lampu</button>
+      <button onclick="kydhsaklar1('off')" class="button-error pure-button">Matikan Lampu</button>
+    </div>
+
+    <!--- LAMPU KEDUA --->
+    <div class="pure-u-1 pure-u-md-1-3">
+      <img src="assets/images/off.gif" alt="" id="lampu2" />
+      <button onclick="kydhsaklar2('on')" class="button-secondary pure-button">Hidupkan Lampu</button>
+      <button onclick="kydhsaklar2('off')" class="button-error pure-button">Matikan Lampu</button>
+    </div>
+
+    <!--- LAMPU KETIGA --->
+    <div class="pure-u-1 pure-u-md-1-3">
+      <img src="assets/images/off.gif" alt="" id="lampu3" />
+      <button onclick="kydhsaklar3('on')" class="button-secondary pure-button">Hidupkan Lampu</button>
+      <button onclick="kydhsaklar3('off')" class="button-error pure-button">Matikan Lampu</button>
+    </div>
+
+  </div>
+
+  <!--- Javascript in Here --->
+  <script src="lamp.js" type="application/javascript"></script>
+</body>
+
+</html>
